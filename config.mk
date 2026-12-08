@@ -12,6 +12,7 @@ FIRMWARE_IMAGES := \
     gpueb \
     gz \
     lk \
+    logo \
     mcf_ota \
     mcupm \
     md1img \
